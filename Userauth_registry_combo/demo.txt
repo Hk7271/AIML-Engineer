@@ -1,0 +1,80 @@
+auth -> hk@gmail.com  pass-> hk
+
+
+model ->
+ {
+  "name": "semantic_demo_model",
+  "description": "Semantic similarity classifier",
+  "task_type": "text-classification"
+}
+
+version1 ->
+{
+  "version": "v1",
+  "model_type": "semantic_classifier",
+  "framework": null,
+  "artifact_path": null,
+  "config": {
+    "base_model": "all-MiniLM-L6-v2",
+    "similarity_threshold": 0.75
+  },
+  "input_schema": {
+    "text": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "output_schema": {
+    "label": {
+      "type": "string"
+    }
+  },
+  "status": "experimental",
+  "is_active": true
+}
+
+version2 ->
+{
+  "version": "v2",
+  "model_type": "semantic_classifier",
+  "framework": null,
+  "artifact_path": null,
+  "config": {
+    "base_model": "all-MiniLM-L6-v2",
+    "similarity_threshold": 0.80
+  },
+  "input_schema": {
+    "text": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "output_schema": {
+    "label": {
+      "type": "string"
+    }
+  },
+  "status": "experimental",
+  "is_active": false
+}
+
+
+Activate v2
+
+predict ->
+{
+  "text": "The stock market crashed due to inflation concerns",
+  "documents": [
+    "The economy is facing high inflation",
+    "The cricket team won the championship",
+    "Stock markets saw heavy losses today"
+  ],
+  "tags": [
+    "finance",
+    "sports",
+    "finance"
+  ]
+}
+
+
+

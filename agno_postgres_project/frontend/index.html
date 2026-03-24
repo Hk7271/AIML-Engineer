@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance Sync Dashboard | VSky Solutions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Finance <span class="highlight">Sync</span></h1>
+            <p>PostgreSQL + Groq AI Terminal</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <textarea id="userInput" placeholder="Enter Stock, IPO, or SIP data..."></textarea>
+                <div class="controls">
+                    <label class="switch">
+                        <input type="checkbox" id="statusFlag" checked>
+                        <span class="slider round"></span>
+                    </label>
+                    <span>Sync to DB</span>
+                    <button onclick="sendToAgent()" id="syncBtn">Execute Sync</button>
+                </div>
+            </div>
+
+            <div id="responseBoard" class="response-section">
+                <div class="placeholder-text">Waiting for terminal input...</div>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

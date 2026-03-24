@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-dotenv
+pydantic
+yfinance
+pandas
+requests
+agno
+groq

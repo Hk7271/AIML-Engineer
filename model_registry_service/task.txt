@@ -1,0 +1,86 @@
+Database Integration: Replace JSON registry with relational database.
+                      Create tables: models, model_versions, model_schemas, model_metrics, inference_logs.
+                      Use UUID as primary key for models and versions.
+                      Maintain foreign key relationships.
+                      Store timestamps (created_at, updated_at).
+                      Add indexing on model_id and version_id
+
+Model Identification: Assign UUID to every model
+                      Assign UUID to every model version_id
+                      Use UUID based API routing
+                      Avoid relying on model names
+
+Schema Management:    Store input Schema per model version
+                      Store output Schema per model version
+                      Version schemas along with model versions
+                      Validate inference requests against stored schemas
+                      Expose schema via API endpoint
+
+API Layer:            List models
+                      Total models count
+                      Model details
+                      List versions
+                      Retrive schema
+                      Register Model
+                      Register version
+                      Activate version
+                      Inference endpoint
+
+Metrics & Version:    Store metrics per version in database
+                      Track active version per model
+                      Support version rollback
+                      Maintain version status
+
+Inference Logging:   Store the inference log in database
+                     Track model_id, version_id, input, output, timestamps
+                     Enable log querying by model and version
+
+Artifact Storage:    Store model artifact seperately
+                     Store artifact path in database
+
+Validating The I/P:  Validate input against stored schema before inference
+                     Return output matching to output schema
+                     Return structured validation error
+
+
+
+
+PHASES OF DEVELOPMENT   
+                            Phase 1 – Core Platform (Must Build First)
+
+                                    Database integration
+
+                                    UUID model identification
+
+                                    Model & version tables
+
+                                    Schema storage (input/output schema)
+
+                                    Basic API: list models + model count
+
+                                    Register model + version
+
+                                    Schema retrieval endpoint
+
+                             Phase 2 – Governance
+
+                                    Metrics storage
+
+                                    Version activation
+
+                                    Rollback
+
+                                    Model summary API
+
+                             Phase 3 – Advanced
+
+                                    Inference endpoint
+
+                                    Schema validation
+
+                                    Inference logging
+
+                                    Health check
+
+                                    Performance optimization
+

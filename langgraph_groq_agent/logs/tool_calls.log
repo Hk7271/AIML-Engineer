@@ -1,0 +1,7 @@
+2026-03-04 14:50:41.674338 | Tool: market_sentiment | Input: Bearish market equals panic sell equals fall | Output: Negative Sentiment
+2026-03-04 14:56:15.820615 | Tool: market_sentiment | Input: Rise in market gave excellent returns which gave boom to the market | Output: Neutral Sentiment
+2026-03-04 14:56:17.269208 | Tool: risk_detector | Input: Rise in market gave excellent returns which gave boom to the market | Output: Low Risk
+2026-03-04 15:10:23.251360 | Tool: market_sentiment | Input: Bull market is a rising and rally providing market | Output: Positive Sentiment
+2026-03-04 15:10:24.595383 | Tool: risk_detector | Input: Bull market is a rising and rally providing market | Output: Low Risk
+2026-03-04 15:11:18.101115 | Tool: market_sentiment | Input: rising is bull market | Output: Positive Sentiment
+2026-03-04 15:11:19.559112 | Tool: risk_detector | Input: rising is bull market | Output: Low Risk
